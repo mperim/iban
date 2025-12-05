@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ödeme IBAN Bilgisi</title>
+<style>
+body{font-family:Arial;text-align:center;padding:40px;}
+code{font-size:22px;border:1px solid #aaa;padding:10px;border-radius:6px;display:inline-block;margin:20px;}
+button{padding:12px 20px;font-size:18px;background:#333;color:#fff;border:none;border-radius:6px;cursor:pointer;}
+</style>
+</head>
+<body>
+<h2>Ödeme için IBAN bilgisi:</h2>
+<code id="iban">TR48 0006 4000 0011 5201 3786 38</code>
+<br><br>
+<button onclick="navigator.clipboard.writeText(document.getElementById('iban').innerText)">Kopyala</button>
+<p>IBAN'ı kopyalayıp bankaya yapıştırabilirsiniz.</p>
+</body>
+</html>
